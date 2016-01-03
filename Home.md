@@ -10,8 +10,9 @@ A [Gulp](http://gulpjs.com/) process is then used to build the blocks. The patte
 
 ## Table of Contents
 
-1. [Types of pattern](1.-Types-of-Pattern-(aka-Blocks))
-2. Firefly flavored BEM
-3. Writing a new patterns
-4. Wiring a pattern into Firefly.
-5. Updating an existing pattern
+1. [Types of pattern (aka Blocks)](1.-Types-of-Pattern-(aka-Blocks))
+2. Folder setup
+3. Firefly flavored BEM
+4. Writing a new patterns
+5. Wiring a pattern into Firefly.
+6. Updating an existing pattern
