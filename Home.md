@@ -10,7 +10,7 @@ A [Gulp](http://gulpjs.com/) process is then used to build the blocks. The patte
 
 ## Table of Contents
 
-1. Types of pattern
+1. [Types of pattern](1.-Types-of-Pattern-(aka-Blocks))
 2. Firefly flavored BEM
 3. Writing a new patterns
 4. Wiring a pattern into Firefly.
