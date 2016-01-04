@@ -16,4 +16,5 @@ Essentially, **the pattern library is an attempt to introduce one source of trut
 2. [Folder Setup](2.-Folder-setup)
 3. [Gulp commands](3.-Gulp-commands)
 4. [Writing a pattern (aka Block)](4.-Writing-a-pattern-(aka-block))
-4. [Wiring a pattern into Firefly](5.-Wiring-a-pattern-into-Firefly)
+5. [Wiring a pattern into Firefly](5.-Wiring-a-pattern-into-Firefly)
+6. [Styling](6.-Styling)
