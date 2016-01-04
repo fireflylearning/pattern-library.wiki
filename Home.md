@@ -18,3 +18,4 @@ Essentially, **the pattern library is an attempt to introduce one source of trut
 4. [Writing a pattern (aka Block)](4.-Writing-a-pattern-(aka-block))
 5. [Wiring a pattern into Firefly](5.-Wiring-a-pattern-into-Firefly)
 6. [Styling](6.-Styling)
+7. [Branches](7.-Branches)
