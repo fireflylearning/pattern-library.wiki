@@ -1,3 +1,4 @@
+```javascript
 /**********************************************************
 ADOBE SYSTEMS INCORPORATED 
 Copyright 2005-2010 Adobe Systems Incorporated 
@@ -107,3 +108,4 @@ function getSVGOptions()
 	
 	return svgSaveOpts;	
 }
+```
